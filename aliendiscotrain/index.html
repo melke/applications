@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Alien Disco Train</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hud">
+        <div>
+          <p class="label">Aliens</p>
+          <p class="value"><span id="followers">1</span> / 10</p>
+        </div>
+        <div>
+          <p class="label">Tid kvar</p>
+          <p class="value"><span id="time">60.0</span>s</p>
+        </div>
+        <div>
+          <p class="label">Status</p>
+          <p class="value" id="status">Samla tåget</p>
+        </div>
+      </section>
+
+      <canvas id="game" width="420" height="760" aria-label="Alien Disco Train"></canvas>
+
+      <section class="controls">
+        <h1>Alien Disco Train</h1>
+        <p>
+          Dra fingret eller musen åt sidorna. Samla 10 aliens innan tiden tar slut.
+          Krockar du med hinder tappar du sista vagnen.
+        </p>
+        <div class="buttons">
+          <button id="startButton">Starta om</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
